@@ -1,0 +1,3 @@
+﻿  someserver.cpp
+C:\Users\silver\source\repos\someserver\someserver\someserver.cpp(8,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  someserver.vcxproj -> C:\Users\silver\source\repos\someserver\x64\Debug\someserver.exe

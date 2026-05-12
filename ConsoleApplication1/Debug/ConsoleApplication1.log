@@ -1,0 +1,15 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (ConsoleApplication1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  collision.cpp
+  Cscreens.cpp
+  main.cpp
+C:\Users\silver\source\repos\ConsoleApplication1\ConsoleApplication1\main.cpp(39,16): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\ConsoleApplication1\ConsoleApplication1\main.cpp(237,30): warning C4305: '*=': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\ConsoleApplication1\ConsoleApplication1\main.cpp(262,29): warning C4305: '*=': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\ConsoleApplication1\ConsoleApplication1\main.cpp(216,13): warning C4809: switch statement has redundant 'default' label; all possible 'case' labels are given
+  movement.cpp
+C:\Users\silver\source\repos\ConsoleApplication1\ConsoleApplication1\movement.h(42,31): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file 'movement.cpp')
+  
+  Platform.cpp
+  Generating Code...
+  ConsoleApplication1.vcxproj -> C:\Users\silver\source\repos\ConsoleApplication1\Debug\Enginedemo.exe

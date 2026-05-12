@@ -1,0 +1,96 @@
+﻿  Collision.cpp
+  enginedemo2.cpp
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         ]
+  (compiling source file 'enginedemo2.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(73,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'enginedemo2.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         ]
+  (compiling source file 'enginedemo2.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         ]
+  (compiling source file 'enginedemo2.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\timeslow.h(9,13): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'enginedemo2.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(24,12): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(30,33): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(30,33): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(30,33): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(30,33): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(30,33): warning C4244:         ]
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(36,17): warning C4305: '*=': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(248,21): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(250,21): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\enginedemo2.cpp(251,22): warning C4305: 'argument': truncation from 'double' to 'float'
+  Game.cpp
+  movement.cpp
+  player.cpp
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         ]
+  (compiling source file 'player.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(73,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'player.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         ]
+  (compiling source file 'player.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         ]
+  (compiling source file 'player.cpp')
+  
+  timeslow.cpp
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(30,47): warning C4244:         ]
+  (compiling source file 'timeslow.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(73,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'timeslow.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(77,36): warning C4244:         ]
+  (compiling source file 'timeslow.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244: 'return': conversion from 'const T' to 'int', possible loss of data
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         with
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         [
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:             T=float
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\player.h(82,36): warning C4244:         ]
+  (compiling source file 'timeslow.cpp')
+  
+C:\Users\silver\source\repos\enginedemo2\enginedemo2\timeslow.h(9,13): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'timeslow.cpp')
+  
+  Generating Code...
+  enginedemo2.vcxproj -> C:\Users\silver\source\repos\enginedemo2\Debug\enginedemo2.exe
